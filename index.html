@@ -1,0 +1,88 @@
+<html> 
+    <head> 
+        <title>Shopping cart</title> 
+    </head> 
+    <header> 
+        <center> 
+           <img src="vegetable.png" align="center" alt="headerimage" width="900" 
+height="250"> 
+        </center> 
+        <marquee behavior="alternative" scrollamount="10" direction="left"> 
+            <font size="6" color="yellow" face="arial"><b>Fresh Vegetables</b></font> 
+             <font size="6" color="yellow" face="arial"><b>-</b></font> 
+              <font size="6" color="yellow" face="arial"><b>From the farms to your kitchen</b></font> 
+        </marquee> 
+    </header> 
+    <body bgcolor="lightgreen"> 
+        <center> 
+            <table border="2" cellpadding="5"> 
+                <tr> 
+                    <td><img src="brinjal.png" height="100" width="100"></td> 
+                    <td>Eggplant:purple 
+                     <br>Quantity:500gms  
+                     <br>Price:₹70.00/kg   
+                    </td> 
+                    <td>₹35.00</td> 
+                    <td><input type="button" onclick="addToCart(35.00)" value="add to cart"</td> 
+                </tr> 
+                <tr> 
+                    <td><img src="tomato1.png" height="100" width="100"></td> 
+                    <td>Tomato:hybrid 
+                     <br>Quantity:1 kg 
+                     <br>Price:₹30.00/kg   
+                    </td> 
+                    <td>₹35.00</td> 
+                    <td><input type="button" onclick="addToCart(30.00)" value="add to cart"</td> 
+                </tr> 
+                <tr> 
+                   <td><img src="tomato3.png" height="100" width="100"></td> 
+                    <td>Tomato:local 
+                     <br>Quantity:1 kg 
+                     <br>Price:₹40.00/kg   
+                    </td> 
+                    <td>₹40.00</td> 
+                    <td><input type="button" onclick="addToCart(40.00)" value="add to cart"</td>  
+                </tr> 
+                <tr> 
+                    <td><img src="bendi.png" height="100" width="100"></td> 
+                    <td>okra:bhindi 
+                     <br>Quantity:500gms 
+                     <br>Price:₹90.00/kg   
+                    </td> 
+                    <td>₹45.00</td> 
+                    <td><input type="button" onclick="addToCart(45.00)" value="add to cart"</td>  
+                </tr> 
+                <tr> 
+                    <td><img src="chilli.png" height="100" width="100"></td> 
+                    <td>chillies:green 
+                     <br>Quantity:250gms 
+                     <br>Price:₹100.00/kg   
+                    </td> 
+                    <td>₹25.00</td> 
+                    <td><input type="button" onclick="addToCart(25.00)" value="add to cart"</td>  
+                </tr> 
+                <tr> 
+                   <td><img src="c3.png" height="100" width="100"></td> 
+                    <td>cucumber:indian 
+                     <br>Quantity:500gms 
+                     <br>Price:₹80.00/kg   
+                    </td> 
+                    <td>₹40.00</td> 
+                    <td><input type="button" onclick="addToCart(40.00)" value="add to cart"</td  
+                </tr> 
+            </table> 
+        </center> 
+        <button onclick="calculateTotal()" id="submitBtn">Submit</button> 
+        <script> 
+            let totalAmount=0; 
+            function addToCart(price){ 
+                alert("item added to cart"); 
+                totalAmount+=price; 
+            } 
+            function calculateTotal(){ 
+                alert('Total amount:'+totalAmount); 
+            } 
+        </script> 
+ 
+    </body> 
+    </html>
